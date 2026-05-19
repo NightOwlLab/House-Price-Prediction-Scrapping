@@ -1,0 +1,6 @@
+data/
+*.txt
+*.sh
+__pycache__/
+*.pyc
+*.pyo
